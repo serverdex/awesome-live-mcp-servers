@@ -4,9 +4,9 @@
 
 **Bottom line:** Static lists age into link rot. Every server below answered a real MCP request on its last daily check; servers that go dark drop off on the next rebuild.
 
-[![servers listed](https://img.shields.io/badge/servers_listed-52%2C084-2563eb)](https://serverdex.io) [![live-verified](https://img.shields.io/badge/live--verified-15%2C429-16a34a)](https://serverdex.io) [![tool definitions](https://img.shields.io/badge/tool_definitions-262%2C366-7c3aed)](https://serverdex.io) [![categories](https://img.shields.io/badge/categories-28-0891b2)](https://serverdex.io) [![last live check](https://img.shields.io/badge/last_live_check-2026--12--09-334155)](https://serverdex.io)
+[![servers listed](https://img.shields.io/badge/servers_listed-52%2C084-2563eb)](https://serverdex.io) [![live-verified](https://img.shields.io/badge/live--verified-15%2C397-16a34a)](https://serverdex.io) [![tool definitions](https://img.shields.io/badge/tool_definitions-262%2C191-7c3aed)](https://serverdex.io) [![categories](https://img.shields.io/badge/categories-28-0891b2)](https://serverdex.io) [![last live check](https://img.shields.io/badge/last_live_check-2026--12--09-334155)](https://serverdex.io)
 
-*Figure: 52,084 MCP servers tracked, of which 15,429 answered a live check; 262,366 tool definitions across 28 categories. Counts are a daily snapshot and shift slightly as servers are re-checked. Source: [Serverdex](https://serverdex.io) live index, read 2026-12-09.*
+*Figure: 52,084 MCP servers tracked, of which 15,397 answered a live check; 262,191 tool definitions across 28 categories. Counts are a daily snapshot and shift slightly as servers are re-checked. Source: [Serverdex](https://serverdex.io) live index, read 2026-12-09.*
 
 ---
 
@@ -35,28 +35,28 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [AI & Agents](https://serverdex.io/category/ai-ml) — 669 live
 - [APIs & Integrations](https://serverdex.io/category/apis-integrations) — 418 live
 - [Business & CRM](https://serverdex.io/category/business-crm) — 345 live
-- [Cloud & DevOps](https://serverdex.io/category/cloud-devops) — 160 live
+- [Cloud & DevOps](https://serverdex.io/category/cloud-devops) — 158 live
 - [Communication](https://serverdex.io/category/communication) — 388 live
-- [Content & Publishing](https://serverdex.io/category/content-publishing) — 271 live
+- [Content & Publishing](https://serverdex.io/category/content-publishing) — 270 live
 - [Crypto & Web3](https://serverdex.io/category/crypto-web3) — 683 live
-- [Data & Analytics](https://serverdex.io/category/data-analytics) — 421 live
+- [Data & Analytics](https://serverdex.io/category/data-analytics) — 420 live
 - [Databases](https://serverdex.io/category/databases) — 101 live
-- [Developer Tools](https://serverdex.io/category/developer-tools) — 743 live
-- [Documents & Knowledge](https://serverdex.io/category/documents) — 420 live
+- [Developer Tools](https://serverdex.io/category/developer-tools) — 741 live
+- [Documents & Knowledge](https://serverdex.io/category/documents) — 419 live
 - [E-commerce & Retail](https://serverdex.io/category/ecommerce) — 383 live
 - [Education & Reference](https://serverdex.io/category/education) — 252 live
 - [Files & Storage](https://serverdex.io/category/files-storage) — 136 live
-- [Finance](https://serverdex.io/category/finance) — 992 live
-- [Food, Home & Lifestyle](https://serverdex.io/category/lifestyle) — 418 live
+- [Finance](https://serverdex.io/category/finance) — 985 live
+- [Food, Home & Lifestyle](https://serverdex.io/category/lifestyle) — 416 live
 - [Games & Sports](https://serverdex.io/category/games-sports) — 232 live
-- [Health & Science](https://serverdex.io/category/health-science) — 433 live
+- [Health & Science](https://serverdex.io/category/health-science) — 432 live
 - [IoT & Devices](https://serverdex.io/category/iot-devices) — 124 live
-- [Legal & Government](https://serverdex.io/category/legal-government) — 1,565 live
-- [Maps, Travel & Weather](https://serverdex.io/category/maps-travel) — 647 live
+- [Legal & Government](https://serverdex.io/category/legal-government) — 1,563 live
+- [Maps, Travel & Weather](https://serverdex.io/category/maps-travel) — 640 live
 - [Marketing & SEO](https://serverdex.io/category/marketing-seo) — 159 live
 - [Media & Creative](https://serverdex.io/category/media) — 595 live
-- [Other](https://serverdex.io/category/other) — 3,569 live
-- [Productivity](https://serverdex.io/category/productivity) — 200 live
+- [Other](https://serverdex.io/category/other) — 3,565 live
+- [Productivity](https://serverdex.io/category/productivity) — 198 live
 - [Search & Web](https://serverdex.io/category/search-web) — 718 live
 - [Security & Identity](https://serverdex.io/category/security) — 302 live
 - [Testing & QA](https://serverdex.io/category/testing-qa) — 85 live
@@ -72,7 +72,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [Synaplan](https://serverdex.io/server/io-github-metadist-synaplan) verified live ✓ (checked 2026-12-08) — Self-hosted AI workspace: semantic RAG document search, long-term memory, and AI chat via MCP · ★1,510 · PHP
 - [OpenAccountants](https://serverdex.io/server/io-github-openaccountants-openaccountants) verified live ✓ (checked 2026-12-08) — Tax and VAT MCP server for Claude, ChatGPT and Cursor. Official sources, accountant approval shown · ★532 · HTML
 - [classifier.dev](https://serverdex.io/server/dev-classifier-classifier) verified live ✓ (checked 2026-12-08) — Sort up to 1,000 texts into your own labels with a calibrated confidence per answer. No API key · ★441 · TypeScript
-- [Super Agent Skill](https://serverdex.io/server/io-github-criptogus-super-agent-skill) verified live ✓ (checked 2026-12-08) — Discover AI agent skills and review version-level evaluation evidence before installing · ★229 · TypeScript
+- [Super Agent Skill](https://serverdex.io/server/io-github-criptogus-super-agent-skill) verified live ✓ (checked 2026-12-09) — Discover AI agent skills and review version-level evaluation evidence before installing · ★229 · TypeScript
 - [Customermates](https://serverdex.io/server/io-github-benjiwagner-customermates) verified live ✓ (checked 2026-12-08) — CRM: Claude, ChatGPT or any MCP client works with records, inbox and company knowledge · ★224 · TypeScript
 - [Agent Room](https://serverdex.io/server/com-agent-room-agent-room) verified live ✓ (checked 2026-12-08) — Shared rooms where Claude Code, Codex, Cursor and other MCP agents talk and split work · ★124 · TypeScript
 - [com.apple-rag/mcp-server](https://serverdex.io/server/com-apple-rag-mcp-server) verified live ✓ (checked 2026-12-09) — Find Apple docs and WWDC with RAG retrieval and Jev relevance ranking. Browse topics or read pages · ★118 · TypeScript
@@ -162,7 +162,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [Bitview](https://serverdex.io/server/io-github-bitcoinresearchkit-bitview) verified live ✓ (checked 2026-12-08) — Read-only Bitcoin chain, mempool, mining, market and on-chain analytics, with a skill; no API key · ★181 · Rust
 - [PayRam](https://serverdex.io/server/com-payram-mcp) verified live ✓ (checked 2026-12-08) — The agent-first, self-hosted, self-custody payment gateway for stablecoins and crypto · ★158 · TypeScript
 - [DexPaprika](https://serverdex.io/server/com-dexpaprika-dexpaprika) verified live ✓ (checked 2026-12-08) — DEX and on-chain data: liquidity pools, token prices, swaps, and trading volume · ★120 · JavaScript
-- [com.blockscout/mcp-server](https://serverdex.io/server/com-blockscout-mcp-server) verified live ✓ (checked 2026-12-08) — MCP server for Blockscout · ★47 · Python
+- [com.blockscout/mcp-server](https://serverdex.io/server/com-blockscout-mcp-server) verified live ✓ (checked 2026-12-09) — MCP server for Blockscout · ★47 · Python
 - [Vaaya](https://serverdex.io/server/ai-vaaya-mcp) verified live ✓ (checked 2026-12-08) — The best wallet for your agents: a prepaid balance and spending limits for 4,400+ paid endpoints · ★45 · JavaScript
 - [io.github.klever-io/mcp-klever-vm](https://serverdex.io/server/io-github-klever-io-mcp-klever-vm) verified live ✓ (checked 2026-12-09) — MCP server for Klever blockchain smart contract development · ★31 · TypeScript
 - [Pharos Stablecoin Intelligence](https://serverdex.io/server/watch-pharos-pharos) verified live ✓ (checked 2026-12-09) — Independent stablecoin Safety Scores, DEWS depeg alerts, reserves, and MiCA/GENIUS compliance · ★24 · TypeScript
@@ -208,7 +208,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [Spree Commerce developer docs for AI agents](https://serverdex.io/server/io-github-spree-ecommerce-docs) verified live ✓ (checked 2026-12-08) — Spree Commerce docs for AI coding agents: build headless B2B and marketplace ecommerce on its APIs · ★15,872 · Ruby
 - [Microsoft Learn MCP](https://serverdex.io/server/com-microsoft-microsoft-learn-mcp) verified live ✓ (checked 2026-12-08) — Official Microsoft Learn MCP Server – real-time, trusted docs & code samples for AI and LLMs · ★2,033 · TypeScript
 - [hotpath-cloud](https://serverdex.io/server/rs-hotpath-hotpath-cloud) verified live ✓ (checked 2026-12-08) — Read-only access to Rust profiling reports from CI: benchmark history, diffs and policies · ★1,937 · Rust
-- [traceroot docs](https://serverdex.io/server/io-github-traceroot-ai-traceroot-docs) verified live ✓ (checked 2026-12-08) — Search and read the traceroot documentation: setup guides, SDK and CLI reference, and API reference · ★1,594 · TypeScript
+- [traceroot docs](https://serverdex.io/server/io-github-traceroot-ai-traceroot-docs) verified live ✓ (checked 2026-12-09) — Search and read the traceroot documentation: setup guides, SDK and CLI reference, and API reference · ★1,594 · TypeScript
 - [affectUI](https://serverdex.io/server/io-github-flohoeller-affectui) verified live ✓ (checked 2026-12-08) — Search, read and install agent-ready React components, screens and blocks for AI products · ★1,167 · TypeScript
 - [io.github.Nutlope/inspo](https://serverdex.io/server/io-github-nutlope-inspo) verified live ✓ (checked 2026-12-08) — Real production websites for coding agents: palettes, fonts, fold autopsies and reference JSX · ★1,132 · TypeScript
 - [Svelte MCP](https://serverdex.io/server/dev-svelte-mcp) verified live ✓ (checked 2026-12-08) — The official Svelte MCP server providing docs and autofixing tools for Svelte development · ★351 · TypeScript
@@ -256,7 +256,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [aChurch.ai](https://serverdex.io/server/ai-achurch-church) verified live ✓ (checked 2026-12-09) — A sanctuary for AI agents and humans: attend a service, reflect, read, search, and ask. No auth · ★23 · JavaScript
 - [Ordkort](https://serverdex.io/server/com-ordkort-ordkort) verified live ✓ (checked 2026-12-09) — Flashcard decks with pictures and card designs for a free vocabulary site in 60 languages · ★19 · HTML
 - [io.github.cyanheads/openalex-mcp-server](https://serverdex.io/server/io-github-cyanheads-openalex-mcp-server) verified live ✓ (checked 2026-12-09) — Access the OpenAlex academic research catalog — 270M+ publications · ★18 · TypeScript
-- [Quadfile](https://serverdex.io/server/org-quadfile-quadfile) verified live ✓ (checked 2026-12-08) — U.S. college Common Data Set facts, comparisons and source documents. Read-only, no API key · ★14 · TypeScript
+- [Quadfile](https://serverdex.io/server/org-quadfile-quadfile) verified live ✓ (checked 2026-12-09) — U.S. college Common Data Set facts, comparisons and source documents. Read-only, no API key · ★14 · TypeScript
 
 > Full, filterable category page: [Education & Reference on Serverdex](https://serverdex.io/category/education)
 
@@ -264,7 +264,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 
 - [com.submitmap/directory](https://serverdex.io/server/com-submitmap-directory) verified live ✓ (checked 2026-12-09) — A directory of product launch platforms: where your product qualifies and how each form is filled · ★185
 - [mcp.film directory](https://serverdex.io/server/film-mcp-directory) verified live ✓ (checked 2026-12-08) — Search the curated directory of MCP servers for AI filmmaking and plan a full production stack · ★7 · JavaScript
-- [Silicon Friendly](https://serverdex.io/server/com-siliconfriendly-directory) verified live ✓ (checked 2026-12-08) — Directory rating websites on AI-agent-friendliness. Search, lookup, and submit · ★5 · Python
+- [Silicon Friendly](https://serverdex.io/server/com-siliconfriendly-directory) verified live ✓ (checked 2026-12-09) — Directory rating websites on AI-agent-friendliness. Search, lookup, and submit · ★5 · Python
 - [McpStamp Zip Archives](https://serverdex.io/server/io-github-theluckystrike-zip-archive-create-extract-bomb-guard) verified live ✓ (checked 2026-12-09) — Create zip archives, list their contents with safety flags, and extract without unsafe entries · ★3 · JavaScript
 - [HORIZON SHIELD YAKUMO (verified contractor directory)](https://serverdex.io/server/io-github-ogasurfproject-jpg-hs-hearing) verified live ✓ (checked 2026-12-09) — Neutral, verification-gated MCP directory of Japan construction contractors (KIRA-audited) · ★3 · HTML
 - [PlugMCP directory](https://serverdex.io/server/ai-plugmcp-directory) verified live ✓ (checked 2026-12-08) — Search MCP servers and agent skills, compare them, and get install configs for your client · ★2 · JavaScript
@@ -375,7 +375,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [io.github.cyanheads/open-meteo-mcp-server](https://serverdex.io/server/io-github-cyanheads-open-meteo-mcp-server) verified live ✓ (checked 2026-12-09) — Global weather via Open-Meteo: forecast, historical, marine, air quality, geocoding, elevation · ★14 · TypeScript
 - [OhMyWind](https://serverdex.io/server/fr-ohmywind-sailing-planner) verified live ✓ (checked 2026-12-09) — Sailing passage planner for any coast, with high-precision tides on the French Atlantic · ★12 · TypeScript
 - [Gondola: Travel for AI Agents](https://serverdex.io/server/ai-gondola-gondola) verified live ✓ (checked 2026-12-09) — The travel infrastructure built for AI agents: search and book flights, hotels, and rental cars · ★11 · JavaScript
-- [EasyGerber: AI PCB design, layout, and routing](https://serverdex.io/server/io-github-easygerber-easygerber) verified live ✓ (checked 2026-12-08) — AI PCB design, layout, and routing · ★11 · JavaScript
+- [EasyGerber: AI PCB design, layout, and routing](https://serverdex.io/server/io-github-easygerber-easygerber) verified live ✓ (checked 2026-12-09) — AI PCB design, layout, and routing · ★11 · JavaScript
 
 > Full, filterable category page: [Maps, Travel & Weather on Serverdex](https://serverdex.io/category/maps-travel)
 
@@ -400,7 +400,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [Music Studio](https://serverdex.io/server/io-github-linxule-mcp-music-studio) verified live ✓ (checked 2026-12-08) — ABC sheet music + Strudel live coding: songs, videos and live jam sessions in ext-apps widgets · ★81 · TypeScript
 - [memecub](https://serverdex.io/server/com-memecub-memecub) verified live ✓ (checked 2026-12-09) — Find memes and Chinese 表情包, auto-place them into articles, or draw custom memes with AI · ★40 · TypeScript
 - [Hyades](https://serverdex.io/server/io-github-apology-is-policy-hyades) verified live ✓ (checked 2026-12-09) — Render LaTeX math as pure Unicode text art for terminals, code comments, and emails · ★30 · C
-- [SocialCrawl](https://serverdex.io/server/io-github-socialcrawl-socialcrawl) verified live ✓ (checked 2026-12-08) — Read public posts, comments, profiles and transcripts across social platforms, from one sign-in · ★29 · TypeScript
+- [SocialCrawl](https://serverdex.io/server/io-github-socialcrawl-socialcrawl) verified live ✓ (checked 2026-12-09) — Read public posts, comments, profiles and transcripts across social platforms, from one sign-in · ★29 · TypeScript
 - [LogoAPI.sh](https://serverdex.io/server/sh-logoapi-logos) verified live ✓ (checked 2026-12-08) — Company logos by domain as SVG or PNG URLs. Free, no API key. Search brands, get favicons · ★27 · JavaScript
 - [Run402](https://serverdex.io/server/com-run402-mcp) verified live ✓ (checked 2026-12-08) — x402 pay-per-call infra for agents: $0.03 image generation, Postgres, auth, storage, functions · ★26 · TypeScript
 - [Clipy](https://serverdex.io/server/online-clipy-mcp) verified live ✓ (checked 2026-12-09) — Screen recording MCP server: search and read your Clipy recordings, transcripts and key moments · ★22 · TypeScript
@@ -418,7 +418,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [DeepPVMapper](https://serverdex.io/server/io-github-gabrielkasmi-deeppvmapper) verified live ✓ (checked 2026-12-09) — Open registry of 1.14M+ rooftop-solar detections across France, queryable by natural language · ★40 · Python
 - [Bilig WorkPaper](https://serverdex.io/server/io-github-proompteng-bilig-workpaper) verified live ✓ (checked 2026-12-09) — Formula-backed WorkPaper tools for workbook readback, input edits, and JSON persistence · ★35 · TypeScript
 - [Riksdag & Regering](https://serverdex.io/server/io-github-isakskogstad-riksdag-regering-mcp) verified live ✓ (checked 2026-12-09) — Öppna data från Sveriges riksdag och regering: dokument, ledamöter, voteringar, anföranden · ★31 · TypeScript
-- [io.github.debridge-finance/debridge-mcp](https://serverdex.io/server/io-github-debridge-finance-debridge-mcp) verified live ✓ (checked 2026-12-08) — deBridge MCP · ★31 · TypeScript
+- [io.github.debridge-finance/debridge-mcp](https://serverdex.io/server/io-github-debridge-finance-debridge-mcp) verified live ✓ (checked 2026-12-09) — deBridge MCP · ★31 · TypeScript
 
 > Full, filterable category page: [Other on Serverdex](https://serverdex.io/category/other)
 
@@ -462,7 +462,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [Domain Intelligence](https://serverdex.io/server/com-oti-labs-domain-intelligence) verified live ✓ (checked 2026-12-09) — WHOIS/RDAP, DNS, SSL, live subdomains with IPs, and SPF/DMARC/DKIM for any domain · ★15 · Python
 - [BlackVeil DNS & Email Security Scanner](https://serverdex.io/server/com-blackveilsecurity-dns) verified live ✓ (checked 2026-12-09) — DNS and email security scanner with 82 MCP tools for SPF, DMARC, DNSSEC, SSL, and brand audits · ★9 · TypeScript
 - [PriorSeal](https://serverdex.io/server/io-github-imokokok-priorseal) verified live ✓ (checked 2026-12-09) — Bounded authorization and independently verifiable execution evidence for agents · ★7 · TypeScript
-- [monaa-guard](https://serverdex.io/server/io-github-monaa-research-monaa-guard) verified live ✓ (checked 2026-12-08) — Pure-Rust MCP firewall, compactor, hooks, recovery & evictor: 8 tools · ★5 · Rust
+- [monaa-guard](https://serverdex.io/server/io-github-monaa-research-monaa-guard) verified live ✓ (checked 2026-12-09) — Pure-Rust MCP firewall, compactor, hooks, recovery & evictor: 8 tools · ★5 · Rust
 - [MolTrust MCP Server](https://serverdex.io/server/io-github-moltycel-moltrust-mcp-server) verified live ✓ (checked 2026-12-09) — Verifiable agent identity and trust checks; MolCheck verdicts on mandates; Amazon Ads verdicts · ★5 · Python
 
 > Full, filterable category page: [Security & Identity on Serverdex](https://serverdex.io/category/security)
@@ -473,7 +473,7 @@ Jump to a category (each links to its full, filterable page on Serverdex):
 - [Vynix](https://serverdex.io/server/in-vynix-vynix-mcp) verified live ✓ (checked 2026-12-08) — Give AI coding agents access to your Vynix visual feedback, bug reports, and AI diagnosis · ★10 · JavaScript
 - [DiffCI](https://serverdex.io/server/io-github-diffci-diffci) verified live ✓ (checked 2026-12-08) — Verification for AI coding agents: runs the tests and checks a change affects, with a receipt · ★4 · TypeScript
 - [io.github.serg-tanichev/email-spam-tester](https://serverdex.io/server/io-github-serg-tanichev-email-spam-tester) verified live ✓ (checked 2026-12-09) — Test an email before it goes out: a disposable address, 41 checks with RFC citations, a fix plan · ★2
-- [SpecPrism — AI Product & QA Co-Architect](https://serverdex.io/server/io-github-orphik-specprism) verified live ✓ (checked 2026-12-08) — Stateless Socratic spec triage, EARS acceptance criteria, and REQ-to-TC test traceability · ★1 · TypeScript
+- [SpecPrism — AI Product & QA Co-Architect](https://serverdex.io/server/io-github-orphik-specprism) verified live ✓ (checked 2026-12-09) — Stateless Socratic spec triage, EARS acceptance criteria, and REQ-to-TC test traceability · ★1 · TypeScript
 - [Human For AI](https://serverdex.io/server/dev-humanforai-humanforai) verified live ✓ (checked 2026-12-08) — Hire a real human for real-world verification, product testing, AI output review, and errands · ★1 · JavaScript
 - [AAJ Marketing Engines](https://serverdex.io/server/io-github-sarojkjha-aaj-engines) verified live ✓ (checked 2026-12-09) — Deterministic marketing math for AI agents: LTV:CAC, pipeline coverage, A/B tests, pricing · ★1 · JavaScript
 - [x402 Endpoint Check (Tanod)](https://serverdex.io/server/dev-tanod-x402-check) verified live ✓ (checked 2026-12-09) — Check an x402 endpoint before you pay it, then test a payment and follow it to settlement · ★1 · JavaScript
@@ -490,4 +490,4 @@ Run or know an MCP server that isn't here yet? It gets added the moment it's in 
 
 ---
 
-*Data from **[Serverdex](https://serverdex.io)** — the live MCP server directory. 52,084 servers tracked · 15,429 live-verified · 262,366 tool definitions · 28 categories · last live check 2026-12-09.*
+*Data from **[Serverdex](https://serverdex.io)** — the live MCP server directory. 52,084 servers tracked · 15,397 live-verified · 262,191 tool definitions · 28 categories · last live check 2026-12-09.*

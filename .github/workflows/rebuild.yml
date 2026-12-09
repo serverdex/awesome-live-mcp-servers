@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Regenerate README from the Serverdex live index
+      - name: Regenerate the data snapshot from the Serverdex live index
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
@@ -32,12 +32,12 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if [ -n "$(git status --porcelain README.md)" ]; then
+          if [ -n "$(git status --porcelain data/live-index.md)" ]; then
             git config user.name  "serverdex-bot"
             git config user.email "hello@serverdex.io"
-            git add README.md
-            git commit -m "chore: daily rebuild from Serverdex live index"
+            git add data/live-index.md
+            git commit -m "chore: daily data snapshot rebuild from Serverdex live index"
             git push
           else
-            echo "No change in README.md — nothing to commit."
+            echo "No change in data/live-index.md — nothing to commit."
           fi

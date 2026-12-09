@@ -1,5 +1,7 @@
-// Awesome Live MCP Servers — generator.
-// Rebuilds README.md from the Serverdex live index (anon key, least-privilege, RLS-safe).
+// Awesome Live MCP Servers — DATA SNAPSHOT generator.
+// Rebuilds data/live-index.md (NOT README.md) from the Serverdex live index
+// (anon key, least-privilege, RLS-safe). README.md is hand-curated and never
+// touched by this script — the awesome guidelines require a non-generated readme.
 // Credentials come from env (SUPABASE_URL / SUPABASE_ANON_KEY, or the NEXT_PUBLIC_* names).
 // For local runs it falls back to ../.env.local or the serverdex repo's .env.local if present.
 // No secrets are written to disk or printed.
@@ -35,6 +37,11 @@ if (!SUPA_URL || !ANON) { console.error('Missing SUPABASE_URL / SUPABASE_ANON_KE
 const H = { apikey: ANON, Authorization: `Bearer ${ANON}` };
 const REST = `${SUPA_URL.replace(/\/$/, '')}/rest/v1`;
 const LISTABLE = 'published=eq.true&is_indexable=eq.true&registry_status=eq.active';
+// Entry picks only: no archived repos, and a commit within the last year
+// (awesome guidelines ban archived/unmaintained items; endpoint liveness alone
+// does not prove the project is maintained).
+const YEAR_AGO = new Date(Date.now() - 365 * 24 * 3600 * 1000).toISOString();
+const FRESH = `gh_archived=not.is.true&gh_pushed_at=gte.${encodeURIComponent(YEAR_AGO)}`;
 
 async function rows(qs) {
   const r = await fetch(`${REST}/${qs}`, { headers: H });
@@ -82,11 +89,20 @@ function cleanName(n, slug) {
   } catch (e) {}
 
   const cats = await rows(`categories?select=slug,name&order=name.asc`);
-  const sel = 'slug,title,name,description,gh_stars,gh_language,probe_status,probe_checked_at,category_slug,owner_id';
+  const sel = 'slug,title,name,description,gh_stars,gh_language,probe_status,probe_checked_at,category_slug,owner_id,repository_url,homepage_url';
   const catData = [];
+  const seenProject = new Set(); // one project appears once across the whole file
   for (const c of cats) {
     const liveN = await count(`servers?select=slug&${LISTABLE}&probe_status=eq.working&category_slug=eq.${encodeURIComponent(c.slug)}`);
-    const top = await rows(`servers?select=${sel}&${LISTABLE}&probe_status=eq.working&category_slug=eq.${encodeURIComponent(c.slug)}&order=gh_stars.desc.nullslast&limit=10`);
+    const raw = await rows(`servers?select=${sel}&${LISTABLE}&probe_status=eq.working&${FRESH}&category_slug=eq.${encodeURIComponent(c.slug)}&order=gh_stars.desc.nullslast&limit=14`);
+    const top = [];
+    for (const s of raw) {
+      const key = (s.repository_url || s.homepage_url || s.title || s.slug || '').toLowerCase().replace(/\/+$/, '');
+      if (key && seenProject.has(key)) continue;
+      if (key) seenProject.add(key);
+      top.push(s);
+      if (top.length >= 10) break;
+    }
     catData.push({ ...c, liveN: liveN || 0, top });
   }
   const shown = catData.filter((c) => c.top.length > 0);
@@ -94,9 +110,9 @@ function cleanName(n, slug) {
   const L = [];
   const sh = (s) => encodeURIComponent(String(s).replace(/_/g, '__').replace(/-/g, '--').replace(/ /g, '_'));
   const badge = (label, val, color) => `[![${label}](https://img.shields.io/badge/${sh(label)}-${sh(val)}-${color})](https://serverdex.io)`;
-  L.push('# Awesome Live MCP Servers 🟢', '');
-  L.push('> A curated list of **Model Context Protocol (MCP) servers that are actually alive** — every entry is verified answering a live request, rebuilt daily from the [Serverdex](https://serverdex.io) index.', '');
-  L.push('**Bottom line:** Most MCP "awesome" lists age into link rot. This one only ships servers that responded to a real live check — so every entry is a server you can connect to today.', '');
+  L.push('# Live MCP Servers — daily data snapshot', '');
+  L.push('> Machine-generated appendix to the hand-curated list in [README.md](../README.md): the top live-verified Model Context Protocol servers per category, re-checked and rebuilt daily from the [Serverdex](https://serverdex.io) index.', '');
+  L.push('**Bottom line:** Static lists age into link rot. Every server below answered a real MCP request on its last daily check; servers that go dark drop off on the next rebuild.', '');
   L.push([
     badge('servers listed', nf(serversListed), '2563eb'),
     badge('live-verified', nf(liveCount), '16a34a'),
@@ -130,28 +146,22 @@ function cleanName(n, slug) {
       if (/\(moved\)/i.test(name) || /^moved to\b/i.test(desc)) continue;
       const stars = (s.gh_stars != null && s.gh_stars !== '') ? ` · ★${Number(s.gh_stars).toLocaleString('en-US')}` : '';
       const lang = s.gh_language ? ` · ${s.gh_language}` : '';
-      const claim = !s.owner_id ? ` · ⟶ [claim it](https://serverdex.io/server/${s.slug})` : '';
       const checkedOn = s.probe_checked_at ? String(s.probe_checked_at).slice(0, 10) : lastCheck;
-      const badgeTxt = `🟢 verified live ✓ (checked ${checkedOn})`;
+      const badgeTxt = `verified live ✓ (checked ${checkedOn})`;
       const d = desc ? ` — ${desc}` : '';
-      L.push(`- [${name}](https://serverdex.io/server/${s.slug}) ${badgeTxt}${d}${stars}${lang}${claim}`);
+      L.push(`- [${name}](https://serverdex.io/server/${s.slug}) ${badgeTxt}${d}${stars}${lang}`);
     }
-    L.push('', `> Green ✓ = answered our last live check. Run a server here and don't see the ✓ on your page? [See it on Serverdex →](https://serverdex.io/category/${c.slug})`, '');
+    L.push('', `> Full, filterable category page: [${c.name} on Serverdex](https://serverdex.io/category/${c.slug})`, '');
   }
-  L.push('---', '');
-  L.push('## Own one of these servers?', '');
-  L.push('Your server made the live list because it answered — nice work. Make the most of it:', '');
-  L.push('- **Claim your page** so the listing shows *you* as the maintainer, not a question mark: open your server on [Serverdex](https://serverdex.io) and claim it.');
-  L.push('- Keep the **verified live ✓** next to your name — it\'s the signal developers scan for when choosing between two servers that do the same thing.');
-  L.push('- Want your page checked more often, reviewed faster, and surfaced first? That\'s what **Priority Review** on your [Serverdex](https://serverdex.io) server page is for.', '');
-  L.push('No forms to chase here — everything happens on your server\'s Serverdex page. Claim it, and the ✓ is yours to keep.', '');
   L.push('---', '');
   L.push('## Contributing', '');
   L.push('Run or know an MCP server that isn\'t here yet? It gets added the moment it\'s in the index and passes a live check. **[Submit it on Serverdex →](https://serverdex.io/submit)**', '');
   L.push('---', '');
   L.push(`*Data from **[Serverdex](https://serverdex.io)** — the live MCP server directory. ${nf(serversListed)} servers tracked · ${nf(liveCount)} live-verified${toolDefs ? ` · ${nf(toolDefs)} tool definitions` : ''} · ${cats.length} categories · last live check ${lastCheck}.*`, '');
 
-  const outPath = path.resolve(process.cwd(), 'README.md');
+  const outDir = path.resolve(process.cwd(), 'data');
+  fs.mkdirSync(outDir, { recursive: true });
+  const outPath = path.join(outDir, 'live-index.md');
   fs.writeFileSync(outPath, L.join('\n'));
   const entries = shown.reduce((a, c) => a + c.top.length, 0);
   console.log(JSON.stringify({

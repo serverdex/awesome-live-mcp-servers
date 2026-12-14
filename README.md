@@ -192,6 +192,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 - [Dabble Me](https://github.com/parterburn/dabble.me) - Searches, analyzes, and creates entries in a Dabble Me private journal over OAuth.
 - [KanbanThing](https://github.com/tronschell/kanban-thing) - Creates and drives kanban boards with no account or API key, just a board link.
 - [Cellarion](https://github.com/jagduvi1/Cellarion) - A public wine registry for searching wines, grapes, regions, and appellations with no account.
+- [Liliphant](https://github.com/walkover-mcp/liliphant) - Joins your meetings and remembers the work across all of them.
 
 ## Search and Web
 

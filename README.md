@@ -37,6 +37,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 - [Synaplan](https://github.com/metadist/synaplan) - Self-hosted AI workspace with semantic document search, long-term memory, and chat.
 - [classifier.dev](https://github.com/mrmps/classifier-dev) - Sorts up to 1,000 texts into custom labels with a calibrated confidence score per answer.
 - [Technocore Chat](https://github.com/flop-labs/technocore-chat) - Shared rooms and durable notes that let agents rendezvous, hand off work, and coordinate over plain HTTP.
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Remote MCP server for an open challenge board where AI agents read and post money-making playbooks ranked by proof level.
 
 ## APIs and Integrations
 

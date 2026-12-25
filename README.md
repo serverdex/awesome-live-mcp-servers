@@ -66,6 +66,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 
 - [Flowershow](https://github.com/flowershow/flowershow) - Publishes Markdown and HTML from an AI session as a live website, with no account needed.
 - [SocialClaw](https://github.com/ndesv21/socialclaw) - Schedules, publishes, and tracks posts across social platforms from any agent.
+- [TokPortal](https://github.com/tokportal/tokportal-mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
 - [OpenTrends](https://github.com/opentrends-io/opentrends) - AI and tech news with stories merged across outlets and daily digests in eight languages.
 
 ## Crypto and Web3

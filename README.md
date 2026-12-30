@@ -204,6 +204,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 - [EchelonGraph](https://github.com/echelongraph/echelongraph-mcp) - CVE, KEV, EPSS, SBOM, and advisory lookups with per-CVE exposure data, no key required.
 - [Hush](https://github.com/royashbrook/hush) - A secret store for AI agents in which the agent never sees the plaintext.
 - [PQC Tools](https://github.com/quantakrypto/pqc-tools) - Scans code for quantum-vulnerable cryptography and provides NIST post-quantum migration guidance.
+- [TxGuard](https://github.com/idioma/txguard) - Simulates unsigned EVM and Solana transactions and EIP-712 signatures before an agent signs and returns a signed ALLOW, WARN, or BLOCK verdict.
 
 ## Testing and QA
 

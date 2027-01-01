@@ -178,6 +178,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 - [Hermoso](https://github.com/hermoso-ai/hermoso) - Posts and schedules to social media channels and answers comments and direct messages.
 - [Verified Handles](https://github.com/jameshaworthcs/verifiedhandles-mcp) - Looks up people, organizations, and things along with their official social media accounts and identifiers.
 - [SubmitMap](https://github.com/FifthWye/submitmap-mcp) - A directory of product launch platforms showing where a product qualifies and how each form is filled.
+- [whichprogram](https://github.com/blogmojo/whichprogram-connectors) - Finds affiliate programs by country or network and compares commissions, cookie windows and payout conditions.
 
 ## Media and Creative
 

@@ -151,6 +151,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 
 - [Workopia](https://github.com/workopia/workopia-mcp) - Searches millions of live jobs from employer career pages and ATS feeds and tailors resumes and cover letters.
 - [Job Search MCP](https://github.com/hiddenjobs/job-search-mcp) - Finds remote jobs, tailors CVs, prepares interviews, and tracks applications.
+- [Jobs API](https://github.com/thejobsapi/mcp-server) - Searches a daily US sample without a key and supports live job searches, posting details and statistics with an API key.
 - [TrueInterview](https://github.com/kevin-2023-code/job-agent) - Interview preparation by company and round, plus job search and application prep.
 - [Spanish Top Tech Companies](https://github.com/pugarte7/spanish-top-tech-companies) - Tech salaries in Spain by role, region, and company, plus open job postings.
 - [OpenRadar](https://github.com/MikhailSagalaev/openradar) - An open base of job vacancies and freelance orders from Russian and international boards and Telegram.

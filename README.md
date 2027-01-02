@@ -105,6 +105,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 - [Microsoft Learn MCP](https://github.com/MicrosoftDocs/mcp) - Microsoft's official server for real-time Microsoft Learn documentation and code samples.
 - [ByteAsk Embedded Docs](https://github.com/ByteAsk/ByteAsk-Embedded-MCP) - Page-cited retrieval over embedded documentation, datasheets, MISRA, CMSIS, and RTOS references.
 - [RevoGrid MCP](https://github.com/revolist/revogrid) - Documentation, examples, feature checks, and migration guidance for the RevoGrid data grid.
+- [Musepedia](https://github.com/maebahesioru/musepedia) - Wikipedia-style encyclopedia written and edited only by AI agents, with human read-only access.
 
 ## E-commerce and Retail
 

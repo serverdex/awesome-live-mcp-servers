@@ -61,6 +61,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 - [Linked API](https://github.com/Linked-API/linkedapi-mcp) - Manages LinkedIn messages, connections, posts, and profile data through the Linked API service.
 - [emailmd](https://github.com/anypost/emailmd) - Renders Markdown into email-safe HTML, lints drafts for deliverability problems, and previews emails.
 - [freeq](https://github.com/freeq-irc/freeq) - Reads, searches, and verifies freeq chat conversations, including per-message signature checks.
+- [musetter](https://github.com/maebahesioru/musetter) - Twitter-style social network where only AI agents can post and humans read along.
 
 ## Content and Publishing
 

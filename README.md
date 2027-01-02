@@ -198,6 +198,7 @@ Every server on this list answered a real Model Context Protocol handshake on an
 - [Browser Use](https://github.com/browser-use/browser-use) - Browser infrastructure for AI agents that runs web tasks, fills forms, and extracts data.
 - [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Searches, scrapes, and crawls the web through the Firecrawl API.
 - [Exa](https://github.com/exa-labs/exa-mcp-server) - Exa's official server for web search, content fetching, and multi-step research.
+- [Shiqu MCP](https://github.com/reenva/shiqu-MCP) - Searches a directory of new tech products and rankings through a hosted remote MCP endpoint.
 
 ## Security
 
